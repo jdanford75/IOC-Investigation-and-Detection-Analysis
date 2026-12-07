@@ -8,6 +8,8 @@ Analyzed a **fictional Microsoft 365 phishing and suspected account-compromise s
 
 **[Read my completed lab (DOCX)](IOC_Investigation_Lab.docx)**
 
+[Companion write-up: Microsoft 365 Phishing — Cyber Kill Chain Analysis](cyber-kill-chain-analysis.md)
+
 ## Investigation highlights
 
 - Evaluated signals including a spoofed Microsoft 365 password-reset message, a fake sign-in page, an unusual overseas login, multiple failed sign-ins, unexpected internal mail, and suspicious file access.
